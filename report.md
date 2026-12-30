@@ -1,23 +1,23 @@
 # API Reliability Monitor — SLA Report
 
-> Last updated: **2026-12-30 01:34 UTC** &nbsp;|&nbsp; APIs monitored: **12** &nbsp;|&nbsp; Healthy: **6/12** &nbsp;|&nbsp; Avg uptime: **75.9%**
+> Last updated: **2026-12-30 08:37 UTC** &nbsp;|&nbsp; APIs monitored: **12** &nbsp;|&nbsp; Healthy: **6/12** &nbsp;|&nbsp; Avg uptime: **75.9%**
 
 ## SLA summary
 
 | Status | API | Uptime | SLA compliance | Avg (ms) | Max (ms) | SLA threshold | Breaches |
 |--------|-----|-------:|---------------:|---------:|---------:|--------------:|---------:|
-| ❌ | `numbers_trivia` | 0.0% | 73.78% | 2753.3 | 10420.1 | 1000ms | 782/2983 |
-| ❌ | `public_apis_list` | 0.0% | 99.4% | 143.0 | 5075.4 | 1500ms | 18/2983 |
-| ❌ | `ipapi_check` | 42.68% | 99.97% | 144.0 | 4507.0 | 2500ms | 1/2983 |
-| ❌ | `nasa_apod` | 74.22% | 57.49% | 2873.9 | 11152.5 | 2000ms | 1268/2983 |
-| ⚠️ | `dog_ceo_random` | 97.42% | 97.96% | 476.1 | 10509.6 | 2500ms | 61/2983 |
-| ⚠️ | `open_meteo_weather` | 98.66% | 98.06% | 671.9 | 14877.1 | 2000ms | 58/2983 |
-| ✅ | `useless_fact` | 99.06% | 99.56% | 667.9 | 10229.6 | 2500ms | 13/2983 |
-| ✅ | `rest_countries` | 99.5% | 99.23% | 266.7 | 10221.5 | 2500ms | 23/2983 |
-| ✅ | `coingecko_bitcoin` | 99.7% | 99.93% | 96.0 | 4328.4 | 1500ms | 2/2983 |
-| ✅ | `catfact_random` | 99.83% | 99.53% | 267.1 | 10080.2 | 3000ms | 14/2983 |
-| ✅ | `agify_name` | 99.93% | 99.43% | 406.1 | 16112.2 | 2000ms | 17/2983 |
-| ✅ | `jsonplaceholder_posts` | 99.97% | 99.83% | 178.9 | 10927.2 | 2000ms | 5/2983 |
+| ❌ | `numbers_trivia` | 0.0% | 73.76% | 2755.8 | 10420.1 | 1000ms | 783/2984 |
+| ❌ | `public_apis_list` | 0.0% | 99.4% | 143.0 | 5075.4 | 1500ms | 18/2984 |
+| ❌ | `ipapi_check` | 42.66% | 99.97% | 144.0 | 4507.0 | 2500ms | 1/2984 |
+| ❌ | `nasa_apod` | 74.2% | 57.47% | 2876.4 | 11152.5 | 2000ms | 1269/2984 |
+| ⚠️ | `dog_ceo_random` | 97.42% | 97.96% | 476.1 | 10509.6 | 2500ms | 61/2984 |
+| ⚠️ | `open_meteo_weather` | 98.66% | 98.06% | 671.8 | 14877.1 | 2000ms | 58/2984 |
+| ✅ | `useless_fact` | 99.06% | 99.56% | 668.0 | 10229.6 | 2500ms | 13/2984 |
+| ✅ | `rest_countries` | 99.5% | 99.23% | 266.7 | 10221.5 | 2500ms | 23/2984 |
+| ✅ | `coingecko_bitcoin` | 99.7% | 99.93% | 96.0 | 4328.4 | 1500ms | 2/2984 |
+| ✅ | `catfact_random` | 99.83% | 99.53% | 267.1 | 10080.2 | 3000ms | 14/2984 |
+| ✅ | `agify_name` | 99.93% | 99.43% | 406.1 | 16112.2 | 2000ms | 17/2984 |
+| ✅ | `jsonplaceholder_posts` | 99.97% | 99.83% | 178.8 | 10927.2 | 2000ms | 5/2984 |
 
 ## Consistently slow windows
 
